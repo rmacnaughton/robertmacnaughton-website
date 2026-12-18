@@ -6,23 +6,13 @@
 
 ---
 
-## P1 — The Work (audit: C+, worst section)
+## The Work
 
-The audit and Niamh's open structural notes converge here.
+Shipped 2026-12-18 (see Shipped). Remaining here: deliverable language (scripts, 30/60/90) still to be moved into What I Offer — separate P2 task. Essay link hidden pending "Two Revolutions" page (Backlog).
 
-- [ ] **De-prescribe the quadrant copy.** Audit: "too specific and limiting… it's prescribing what we're going to do — which may have nothing to do with this." Rewrite direction per quadrant:
-  - Your Actions → workable actions generally, not what-will-happen-with-Robert
-  - Your People → cultural dynamics, not prescriptive moves
-  - Your Experience → (same lens: acumen, not prescription)
-  - Your Systems → "not bad" — lightest touch
-  - Whole section: broadly applicable **clear stories**, less prescriptive specifics; show acumen.
-- [ ] **Move "the most expensive thing in your life is the conversation you're avoiding" further down** (Niamh, still open — scopes the work too narrowly).
-- [ ] **Replace that slot with subtext that teaches the four quadrants** — how to read them, worked simultaneously; "most coaching focuses on one of these four; I'm well versed across all of them" (the idea, not the copy).
-- [ ] **Write for the buyer who actually walks in** — the skeptical engineering CEO. The site builds trust; it doesn't disclose the scope.
+## Building at the Frontier → shipped as "An AI-Native Practice"
 
-## P1 — Building at the Frontier (audit: C+)
-
-- [ ] **Third pass on the section.** No audit notes beyond the grade — needs a direction conversation first. Prior constraints still stand: assume the reputation; cover what AI does to humans; durable claims; no project portfolio list (Robert's call, 2026-08-10). Unused material: ICON, Keith Martin-Smith / Integral Life episode, Walsh and Dupuy, RRwAI reference deck. Note: Robert has an uncommitted podcast embed (Deep Transformation episode) staged into this section — fold into the same pass.
+Third pass shipped 2026-12-18 (see Shipped). Unused material still parked for future passes: ICON, Keith Martin-Smith / Integral Life episode, Walsh and Dupuy, RRwAI reference deck.
 
 ## P2 — What I Offer (audit: B-)
 
@@ -65,6 +55,8 @@ One rewrite pass absorbing three old open items:
 
 ## Shipped ✅ (decisions preserved — do not re-litigate)
 
+- [x] **"An AI-Native Practice"** (2026-12-18): Building at the Frontier repositioned after the Lifetime Trusted Advisor webinar — eyebrow "How I Work With AI"; AI-native stance leads, builder identity as proof; five-node wire diagram (Your World + My Practice → Shared Context → The Conversation → Between Sessions, loop back into context); caption "The machinery runs so the conversation never starts over."; closing paragraph bridges to The Work via balcony work. Webinar stats, tool names, and branded terms deliberately excluded. Podcast embed retained.
+- [x] **The Work reframed around metacognition** (2026-12-18): quote leads — "The most costly thing on your bottom line is the decision you're avoiding." — the capable-leaders story stays, and a balcony paragraph (Ury) bridges into the quadrants; quadrants are places to look, not services; Your Actions opens with the do:say ratio; inside/outside subtext teaches the map. Theory ("Two Revolutions": Copernicus/Kant) lives in a separate essay, drafted, not yet on site — hidden link with TODO in markup.
 - [x] **Theme switcher: Paper / Terminal / Studio** (2026-09-17) — first "demonstrations of what I'm building" exhibit. Spec: docs/superpowers/specs/2026-09-17-theme-switcher-design.md
 - [x] **Tier 1 visual fixes** (2026-08-08): photo whitewash removed (hero photo itself stays — Niamh approved the original); ink contrast deepened; "Special Projects" rename.
 - [x] **Typeface: DM Serif Display** (2026-08-09) after Cormorant weight-bump, Instrument Serif, and Fraunces were rejected. **PP Fragment declined deliberately** — it's Cosmos Institute's brand face and Robert may coach their incoming CEO. Dev font picker lives in git history at e43c085.
